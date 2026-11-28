@@ -1,0 +1,17 @@
+# FasoGestion
+
+Application de gestion commerciale pour les commerçants du Burkina Faso.
+
+## Fonctionnalités
+- Gestion des ventes
+- Gestion des achats
+- Gestion des stocks
+- Gestion des clients
+- Gestion des fournisseurs
+- Suivi des dépenses
+- Rapports financiers
+- Fonctionnement hors connexion
+- Protection par mot de passe
+
+## Version
+FasoGestion V1.0
